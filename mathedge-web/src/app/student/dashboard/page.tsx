@@ -74,13 +74,21 @@ export default function StudentDashboardPage() {
           <Link href="/" className="text-xl font-bold text-blue-950">
             MathEdge Academy
           </Link>
-          <button
-            type="button"
-            onClick={handleLogout}
-            className="rounded-lg bg-blue-900 px-4 py-2 font-semibold text-white hover:bg-blue-800"
-          >
-            Logout
-          </button>
+          <div className="flex items-center gap-3">
+            <Link
+              href="/student/profile"
+              className="rounded-lg border border-blue-900 px-4 py-2 font-semibold text-blue-900 hover:bg-blue-50"
+            >
+              My Profile
+            </Link>
+            <button
+              type="button"
+              onClick={handleLogout}
+              className="rounded-lg bg-blue-900 px-4 py-2 font-semibold text-white hover:bg-blue-800"
+            >
+              Logout
+            </button>
+          </div>
         </div>
       </header>
 
@@ -106,6 +114,19 @@ export default function StudentDashboardPage() {
         )}
 
         <div className="mt-10 grid gap-5 md:grid-cols-2">
+          <Link
+            href="/student/profile"
+            className="rounded-2xl border border-blue-200 bg-blue-50 p-6 shadow-sm transition hover:border-blue-400"
+          >
+            <h2 className="text-xl font-bold text-blue-950">My Profile</h2>
+            <p className="mt-2 text-slate-600">
+              View and update your name and academic details.
+            </p>
+            <p className="mt-4 text-sm font-semibold text-blue-800">
+              Manage profile →
+            </p>
+          </Link>
+
           <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
             <h2 className="text-xl font-bold text-blue-950">My Learning</h2>
             <p className="mt-2 text-slate-600">
