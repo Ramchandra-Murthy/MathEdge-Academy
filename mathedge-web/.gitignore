@@ -1,0 +1,15 @@
+# Dependencies
+/node_modules
+
+# Next.js build output
+/.next/
+/out/
+/build/
+
+# Local environment variables (never commit real credentials)
+/.env*
+!/.env.example
+
+# TypeScript and tooling
+*.tsbuildinfo
+.DS_Store
